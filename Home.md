@@ -1,1 +1,1 @@
-MAIN: Machine Intelligence @ NIPS
+# MAIN: Machine Intelligence @ NIPS
